@@ -2,11 +2,11 @@
 
 [![Platform](https://img.shields.io/badge/platform-ESP32-blue.svg)](https://www.espressif.com/en/products/socs/esp32)
 [![Language](https://img.shields.io/badge/language-C%2B%2B%20(Arduino)-orange.svg)](https://www.arduino.cc/)
-[![Level](https://img.shields.io/badge/level-Intermediate-green.svg)](#)
+[![Level](https://img.shields.io/badge/level-Beginner-green.svg)](#)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> ESP32 scans LAN hosts/ports and reports open services.
+> ESP32 IoT security project (Arduino/C++): ESP32 scans LAN hosts/ports and reports open services
 
 An **ESP32 IoT security** project focused on attack-surface discovery. authorized networks only.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
@@ -27,7 +27,7 @@ Attack-surface discovery. Authorized networks only.
 ```mermaid
 flowchart LR
     A[Input: TCP scan] --> B[Controller: ESP32]
-    B --> C[Output: Report to Dashboard]
+    B --> C[Output: Signed / encrypted telemetry]
     B --> D[Wi-Fi, TLS, MQTT]
     D --> E[Backend: Node + Express]
     E --> F[(MongoDB)]
@@ -53,8 +53,13 @@ Network-Port-Scanner/
 - Hash any UIDs/PINs; use **TLS** or **signed payloads** for telemetry.
 - Attack-style tooling (scanning, jamming/deauth detection, honeypots) — **authorized networks only**.
 
+## Keywords
+Local Network Port Scanner · ESP32 · ESP32 · Attack-surface discovery. Authorized networks only. · Arduino · C++ ·
+IoT security · embedded systems · hardware security · firmware · cybersecurity ·
+Espressif ESP32 · secure IoT · esp32 · esp32-arduino · iot · iot-security · internet-of-things · embedded · embedded-systems · arduino · cybersecurity · security
+
 ## Topics
-`esp32` `iot` `iot-security` `embedded` `arduino` `cybersecurity` `hardware-security` `firmware` `network` `port` `scanner`
+`esp32` `esp32-arduino` `iot` `iot-security` `internet-of-things` `embedded` `embedded-systems` `arduino` `cybersecurity` `security` `hardware-security` `firmware` `espressif` `microcontroller` `can-bus` `scanner` `authentication` `network` `port`
 
 ---
 
