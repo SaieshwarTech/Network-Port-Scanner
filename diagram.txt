@@ -1,0 +1,13 @@
+Local Network Port Scanner
+==========================
+
+   +-----------------+     +-------------------+     +------------------+
+   | TCP scan        | --> |      ESP32        | --> | Report -> Dashbo |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
